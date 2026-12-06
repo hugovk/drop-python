@@ -19,7 +19,7 @@ import hashlib
 from pprint import pprint  # noqa: F401
 
 from natsort import natsorted  # pip install natsort
-from termcolor import colored  # pip install termcolor
+from termcolor import green  # pip install termcolor
 
 from history_get import load_jsonlines
 from template import get_eols
@@ -92,7 +92,7 @@ def make_chart(dates, totals):
     plt.ylabel("Packages")
 
     outfile = "history.png"
-    print(colored(outfile, "green"))
+    print(green(outfile))
     plt.savefig(outfile, dpi=96 * 2.5)
 
 
